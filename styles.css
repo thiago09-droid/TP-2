@@ -1,0 +1,137 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  margin: 20px;
+  color: #333;
+}
+
+h1 {
+  color: #222;
+}
+
+nav {
+  margin-bottom: 20px;
+}
+
+nav a {
+  margin-right: 10px;
+  text-decoration: none;
+  color: blue;
+}
+
+h2 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+footer {
+  margin-top: 40px;
+  color: #888;
+  font-size: 14px;
+}
+
+/* index */
+#lista-meriendas {
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+.item {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 8px;
+  width: 300px;
+}
+
+#resultado {
+  color: #333;
+  font-size: 16px;
+}
+
+/* destacados */
+#contador {
+  margin-bottom: 16px;
+  font-size: 15px;
+  color: #555;
+}
+
+#contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.tarjeta {
+  background-color: #fff;
+  border: 2px solid #ccc;
+  padding: 15px;
+  width: 180px;
+  cursor: pointer;
+}
+
+.tarjeta h3 {
+  margin: 0 0 6px 0;
+  font-size: 15px;
+}
+
+.tarjeta p {
+  margin: 0;
+  font-size: 13px;
+  color: #666;
+}
+
+.tarjeta.seleccionada {
+  border-color: #007bff;
+  background-color: #e0ecff;
+}
+
+/* listado */
+.botones {
+  margin-bottom: 20px;
+}
+
+#contenedor-juegos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.juego-card {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  padding: 15px;
+  width: 200px;
+}
+
+.juego-card h3 {
+  margin: 0 0 6px 0;
+  font-size: 15px;
+}
+
+.juego-card p {
+  margin: 0 0 6px 0;
+  font-size: 13px;
+  color: #666;
+}
+
+.juego-card span {
+  font-size: 12px;
+  background-color: #007bff;
+  color: white;
+  padding: 2px 8px;
+}
